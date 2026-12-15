@@ -1,4 +1,4 @@
-# Database Design Projects
+# Database Design 
 
 A collection of database design projects and SQL problem-solving exercises created while learning and practicing database concepts.
 
