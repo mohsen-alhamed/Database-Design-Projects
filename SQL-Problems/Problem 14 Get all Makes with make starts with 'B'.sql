@@ -1,0 +1,1 @@
+Select * From Makes Where Make Like 'B%'

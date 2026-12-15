@@ -1,0 +1,1 @@
+Select * From VehicleDetails Where Engine_Liter_Display > 3 AND NumDoors = 2;

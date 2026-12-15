@@ -1,0 +1,1 @@
+Select * From FuelTypes Order By NEWID()

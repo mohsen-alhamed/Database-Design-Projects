@@ -1,0 +1,1 @@
+Select Count(*) as TotalVehicles From VehicleDetails Where NumDoors IS NULL
